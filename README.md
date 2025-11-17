@@ -1,5 +1,7 @@
 # DaphOS Time Tracking API
+
 A minimal REST API built with Spring Boot to manage employees and their working times in healthcare facilities. Supports CRUD operations, simple validation, and overlapping shift checks.
+
 ## Stack
 
 - Java 17
@@ -27,6 +29,7 @@ The following example requests are provided in a format suitable for Postman and
 #### Employee API
 
 ##### Create an employee
+
 ```http
 POST /api/employees
 Content-Type: application/json
@@ -39,25 +42,25 @@ Content-Type: application/json
 
 ##### Get employee by ID
 
-```
+```http
 GET /api/employees/1
 ```
 
 ##### Get employee by name
 
-```
+```http
 GET /api/employees?name=Anna
 ```
 
 ##### Get all employees by role
 
-```
+```http
 GET /api/employees?role=DOCTOR
 ```
 
 ##### Update employee
 
-```
+```http
 PUT /api/employees/1
 Content-Type: application/json
 
@@ -70,6 +73,7 @@ Content-Type: application/json
 #### WorkingTime API
 
 ##### Create a working time
+
 ```http
 POST /api/working-times
 Content-Type: application/json
@@ -83,19 +87,19 @@ Content-Type: application/json
 
 ##### Get working time by ID
 
-```
+```http
 GET /api/working-times/1
 ```
 
 ##### Get all working times for an employee
 
-```
+```http
 GET /api/working-times/employee/1
 ```
 
 ##### Update working time
 
-```
+```http
 PUT /api/working-times/1
 Content-Type: application/json
 
