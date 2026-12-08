@@ -1,4 +1,4 @@
-package com.daphos.timetracking.dto.workingtime;
+package com.timetracking.dto.workingtime;
 
 import lombok.Data;
 

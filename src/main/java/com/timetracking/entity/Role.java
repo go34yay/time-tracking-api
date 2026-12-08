@@ -1,4 +1,4 @@
-package com.daphos.timetracking.entity;
+package com.timetracking.entity;
 
 public enum Role {
     DOCTOR,

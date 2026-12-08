@@ -1,10 +1,10 @@
-package com.daphos.timetracking.service;
+package com.timetracking.service;
 
-import com.daphos.timetracking.dto.workingtime.WorkingTimeRequest;
-import com.daphos.timetracking.dto.workingtime.WorkingTimeResponse;
-import com.daphos.timetracking.entity.Employee;
-import com.daphos.timetracking.entity.WorkingTime;
-import com.daphos.timetracking.repository.WorkingTimeRepository;
+import com.timetracking.dto.workingtime.WorkingTimeRequest;
+import com.timetracking.dto.workingtime.WorkingTimeResponse;
+import com.timetracking.entity.Employee;
+import com.timetracking.entity.WorkingTime;
+import com.timetracking.repository.WorkingTimeRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

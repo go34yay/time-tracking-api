@@ -1,9 +1,9 @@
-package com.daphos.timetracking.controller;
+package com.timetracking.controller;
 
-import com.daphos.timetracking.dto.employee.EmployeeRequest;
-import com.daphos.timetracking.dto.employee.EmployeeResponse;
-import com.daphos.timetracking.entity.Role;
-import com.daphos.timetracking.service.EmployeeService;
+import com.timetracking.dto.employee.EmployeeRequest;
+import com.timetracking.dto.employee.EmployeeResponse;
+import com.timetracking.entity.Role;
+import com.timetracking.service.EmployeeService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,8 +1,8 @@
-package com.daphos.timetracking.controller;
+package com.timetracking.controller;
 
-import com.daphos.timetracking.dto.workingtime.WorkingTimeRequest;
-import com.daphos.timetracking.dto.workingtime.WorkingTimeResponse;
-import com.daphos.timetracking.service.WorkingTimeService;
+import com.timetracking.dto.workingtime.WorkingTimeRequest;
+import com.timetracking.dto.workingtime.WorkingTimeResponse;
+import com.timetracking.service.WorkingTimeService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

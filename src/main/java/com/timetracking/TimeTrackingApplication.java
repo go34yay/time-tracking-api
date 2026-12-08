@@ -1,4 +1,4 @@
-package com.daphos.timetracking;
+package com.timetracking;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

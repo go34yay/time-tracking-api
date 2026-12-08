@@ -1,6 +1,6 @@
-package com.daphos.timetracking.repository;
+package com.timetracking.repository;
 
-import com.daphos.timetracking.entity.WorkingTime;
+import com.timetracking.entity.WorkingTime;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

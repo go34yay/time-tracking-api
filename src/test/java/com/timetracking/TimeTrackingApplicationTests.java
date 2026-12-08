@@ -1,4 +1,4 @@
-package com.daphos.timetracking;
+package com.timetracking;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

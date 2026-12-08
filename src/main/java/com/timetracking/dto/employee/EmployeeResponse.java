@@ -1,6 +1,6 @@
-package com.daphos.timetracking.dto.employee;
+package com.timetracking.dto.employee;
 
-import com.daphos.timetracking.entity.Role;
+import com.timetracking.entity.Role;
 import lombok.Data;
 
 @Data
