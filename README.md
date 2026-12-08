@@ -1,4 +1,4 @@
-# DaphOS Time Tracking API
+# Time Tracking API
 
 A minimal REST API built with Spring Boot to manage employees and their working times in healthcare facilities. Supports CRUD operations, simple validation, and overlapping shift checks.
 
